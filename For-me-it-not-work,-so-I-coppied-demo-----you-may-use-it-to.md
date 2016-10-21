@@ -1,9 +1,11 @@
+I used this site code: http://www.oriongunning.com/demo/gridder/
  ## include
-PS. do not forget to fix:
-* "< div class" into "<div class"
-* "<  link" into "<link"
-* "<  script" into "<script"
-* "<  /script" into "</script"
+
+* PS. do not forget to fix:
+*  "< div class" into "<div class"
+*  "<  link" into "<link"
+*  "<  script" into "<script"
+*  "<  /script" into "</script"
  
 ### HEADER
     <  link href="http://www.oriongunning.com/demo/gridder/css/demo.css" rel="stylesheet">
@@ -13,7 +15,7 @@ PS. do not forget to fix:
 
 
 
-#### Footer
+### Footer
 <  script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
 <  script src="//maxcdn.bootstrapcdn.com/bootstrap/3.3.2/js/bootstrap.min.js"></script>
 <  script src="https://rawgit.com/oriongunning/gridder/master/dist/js/jquery.gridder.min.js"></script>
