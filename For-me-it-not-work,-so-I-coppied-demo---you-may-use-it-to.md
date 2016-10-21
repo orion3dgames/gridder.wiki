@@ -9,11 +9,11 @@
 
 
 #### Footer
-<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
-<script src="//maxcdn.bootstrapcdn.com/bootstrap/3.3.2/js/bootstrap.min.js"></script>
-<script src="https://rawgit.com/oriongunning/gridder/master/dist/js/jquery.gridder.min.js"></script>
+<  script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+<  script src="//maxcdn.bootstrapcdn.com/bootstrap/3.3.2/js/bootstrap.min.js"></script>
+<  script src="https://rawgit.com/oriongunning/gridder/master/dist/js/jquery.gridder.min.js"></script>
 
-<script>
+<  script>
             jQuery(document).ready(function ($) {
 
                 // Call Gridder
@@ -39,7 +39,7 @@
                     }
                 });
             });
-</script>
+<   /script>
 
 
 ### CONTENT EG:
