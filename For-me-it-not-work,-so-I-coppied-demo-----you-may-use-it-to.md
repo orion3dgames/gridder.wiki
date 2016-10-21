@@ -8,8 +8,8 @@ I used this site code: http://www.oriongunning.com/demo/gridder/
 *  "<  /script" into "</script"
  
 ### HEADER
-    <  link href="http://www.oriongunning.com/demo/gridder/css/demo.css" rel="stylesheet">
     <  link rel="stylesheet" href="http://www.oriongunning.com/demo/gridder/css/jquery.gridder.min.css">
+    <  link href="http://www.oriongunning.com/demo/gridder/css/demo.css" rel="stylesheet">
 <   link href="http://fonts.googleapis.com/css?family=Open+Sans:700,800,400,300" rel="stylesheet" type="text/css">
 <   link href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.2/css/bootstrap.min.css" rel="stylesheet">
 
