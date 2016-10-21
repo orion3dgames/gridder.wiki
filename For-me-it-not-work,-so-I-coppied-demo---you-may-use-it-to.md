@@ -1,4 +1,9 @@
  ## include
+PS. do not forget to fix:
+* "< div class" into "<div class"
+* "<  link" into "<link"
+* "<  script" into "<script"
+* "<  /script" into "</script"
  
 ### HEADER
     <  link href="http://www.oriongunning.com/demo/gridder/css/demo.css" rel="stylesheet">
