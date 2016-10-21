@@ -42,10 +42,10 @@
 <   /script>
 
 
-### CONTENT EG:
-<div class="container container-big">
+### CONTENT eg:
+<  div class="container container-big">
             
-            <ul class="gridder">
+            <  ul class="gridder">
                                                         <li class="gridder-list" data-griddercontent="#gridder-content-101">
                         <div class="image" style="background-image: url('http://ddragon.leagueoflegends.com/cdn/img/champion/splash/Jax_0.jpg');">
                             <div class="overlay">
